@@ -12,6 +12,9 @@ pyxend is a Python-based framework and CLI tool for building Visual Studio Code 
 
 > ⚡️ No JavaScript required for extension logic — write VS Code extensions in pure Python.
 
+> [!WARNING]
+> This project is freezed/archived due i have no time. Maybe will continue work in summer.
+
 ![Preview](https://raw.githubusercontent.com/codeFlane/pyxend/main/preview.gif)
 > ⚠️ Note: Preview was recorded when the project was called pyvscode. Now project renamed to pyxend.
 ---
